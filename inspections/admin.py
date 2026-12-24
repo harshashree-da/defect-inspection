@@ -11,7 +11,6 @@ class ProductAdmin(admin.ModelAdmin):
 
     def has_module_permission(self, request):
         return has_role(request.user, ADMINISTRATOR)
-
     def has_view_permission(self, request, obj=None):
         return has_role(request.user, ADMINISTRATOR)
 
